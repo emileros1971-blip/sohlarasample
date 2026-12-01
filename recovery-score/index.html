@@ -477,7 +477,17 @@ body:has(.recovery) #sohlara-wa-standalone, body:has(.recovery) .sohlara-contact
 .recovery h1 {max-width:14ch}
 }
 </style>
-</head>
+<style>
+.rq-choice { background:#fff; color:#194d4b; border:1px solid #9cb5ae; border-radius:12px; min-height:46px; padding:.7rem 1rem; text-align:left; font-weight:600; cursor:pointer; touch-action:manipulation }
+.rq-choice[aria-pressed="true"] { background:#d8efe8; border-color:#194f4c; box-shadow:inset 3px 0 #194f4c }
+#rq-score {scroll-margin-top:calc(var(--header-height,80px) + 2rem)}
+@media(max-width:780px){
+ body:has(.recovery) #sohlara-wa-standalone {inset:auto 10px 12px auto!important; transform:none!important;width:48px;height:48px}
+ body #sohlara-wa-standalone > a {width:48px!important;height:48px!important}
+ body #sohlara-wa-standalone img.sohlara-native-motion {width:80px!important;height:80px!important;top:-16px!important;left:-16px!important}
+ .recovery-card {margin-right:42px}
+}
+</style></head>
 <body class="font-montserrat antialiased">
   
 
@@ -913,40 +923,41 @@ body:has(.recovery) #sohlara-wa-standalone, body:has(.recovery) .sohlara-contact
   <div class="recovery-inner">
     <div class="recovery-intro">
       <span class="recovery-kicker">The Sohlara Recovery Score</span>
-      <h1 id="rq-title" class="font-display">How well are you recovering?</h1>
-      <p>Take a moment to notice how you feel when the working day ends, when you wake up and when you have time to yourself.</p>
+      <h1 id="rq-title" class="font-display">When your day ends, can you actually switch off?</h1>
+      <p>Get your personal recovery score and explore what five days away in Tenerife could look like for you.</p>
     </div>
     <div class="recovery-card" id="recovery-quiz">
       <div id="rq-welcome">
         <p class="recovery-kicker">Free assessment · 3 minutes</p>
-        <h2 class="font-display">Find your recovery score</h2>
-        <p>Answer 12 questions about your everyday experience. You’ll see your personal score as soon as you finish.</p>
+        <h2 class="font-display">How much room do you have to recharge?</h2>
+        <p>Answer 12 quick questions about work, rest and the time you keep for yourself. Your result appears straight away.</p>
         <p class="recovery-note">A reflection tool for personal use. Your score has no clinical or diagnostic meaning.</p>
-        <button type="button" id="rq-start" class="rq-action" hidden>Start my free assessment</button>
+        <button type="button" id="rq-start" class="rq-action" hidden>See my recovery score</button>
         <noscript>Please enable JavaScript to take the assessment.</noscript>
       </div>
-      <form id="rq-step" hidden>
+      <div id="rq-step" hidden>
         <p id="rq-count" class="recovery-kicker"></p>
         <progress id="rq-progress" max="12" value="0" aria-label="Quiz progress"></progress>
         <h2 id="rq-question" tabindex="-1" class="font-display"></h2>
         <fieldset aria-labelledby="rq-question" id="rq-options">
-          <label><input type="radio" required name="frequency" value="0"> Never</label>
-          <label><input type="radio" required name="frequency" value="1"> Sometimes</label>
-          <label><input type="radio" required name="frequency" value="2"> Often</label>
-          <label><input type="radio" required name="frequency" value="3"> Almost always</label>
+          <button class="rq-choice" type="button" value="0" aria-pressed="false">Never</button>
+          <button class="rq-choice" type="button" value="1" aria-pressed="false">Sometimes</button>
+          <button class="rq-choice" type="button" value="2" aria-pressed="false">Often</button>
+          <button class="rq-choice" type="button" value="3" aria-pressed="false">Almost always</button>
         </fieldset>
         <button type="button" class="rq-back" id="rq-back">Back</button>
-        <button type="submit" class="rq-action" id="rq-next">Next question</button>
-      </form>
+
+      </div>
       <div id="rq-result" hidden>
         <p class="recovery-kicker">Your recovery score</p>
         <h2 tabindex="-1" id="rq-score" class="font-display"></h2>
         <p><strong id="rq-band"></strong></p>
         <p id="rq-insight"></p>
         <p class="recovery-note">Higher scores reflect more frequent strain. These ranges are for reflection only.</p>
-        <p>Curious about a retreat in Tenerife? Message the Sohlara team to arrange a free 15-minute discovery call.</p>
-        <a class="rq-action" href="whatsapp://send?phone=34690227210&amp;text=Hi%20Sohlara%20Retreats%2C%20I%27d%20like%20to%20arrange%20a%20free%2015-minute%20discovery%20call." target="_top">Open WhatsApp to arrange a call</a>
-        <p class="recovery-note">If the app doesn’t open, <a class="rq-back" href="https://wa.me/34690227210?text=Hi%20Sohlara%20Retreats%2C%20I%27d%20like%20to%20arrange%20a%20free%2015-minute%20discovery%20call." target="_blank" rel="noopener noreferrer">continue in your browser</a> or message +34 690 227 210.</p>
+        <p>On Sohlara’s Five-Day Reset in Tenerife, there’s time for guided breathwork, gentle yoga and quiet between sessions.</p>
+        <p>On a free 15-minute call, we’ll walk you through a typical day and talk about what you’d want from your stay.</p>
+        <a class="rq-action" href="https://wa.me/34690227210?text=Hi%20Sohlara%20Retreats%2C%20I%27d%20like%20to%20arrange%20a%20free%2015-minute%20discovery%20call." target="_blank" rel="noopener noreferrer">Arrange my free call on WhatsApp</a>
+        
         <button type="button" class="rq-back" id="rq-restart">Take it again</button>
       </div>
     </div>
@@ -1566,7 +1577,7 @@ body:has(.recovery) #sohlara-wa-standalone, body:has(.recovery) .sohlara-contact
   ];
   const byId = key => document.getElementById("rq-" + key);
   const answers = Array(questions.length).fill(null);
-  const choices = Array.from(byId("options").querySelectorAll("input"));
+  const choices = Array.from(byId("options").querySelectorAll(".rq-choice"));
   let current = 0;
 
   function showQuestion() {
@@ -1576,8 +1587,7 @@ body:has(.recovery) #sohlara-wa-standalone, body:has(.recovery) .sohlara-contact
     byId("count").textContent = "Question " + (current + 1) + " of " + questions.length;
     byId("progress").value = current + 1;
     byId("question").textContent = questions[current];
-    choices.forEach(choice => { choice.checked = Number(choice.value) === answers[current]; });
-    byId("next").textContent = current === questions.length - 1 ? "See my score" : "Next question";
+    choices.forEach(choice => choice.setAttribute("aria-pressed", String(Number(choice.value) === answers[current])));
     byId("question").focus({preventScroll: true});
     byId("count").scrollIntoView({block: "start", behavior: "instant"});
   }
@@ -1592,7 +1602,9 @@ body:has(.recovery) #sohlara-wa-standalone, body:has(.recovery) .sohlara-contact
     const [band, insight] = bands[total < 12 ? 0 : total < 24 ? 1 : 2];
     byId("score").textContent = total + " out of 36";
     byId("band").textContent = band;
-    byId("insight").textContent = insight;
+    byId("insight").textContent = answers[1] >= 2 && answers[7] >= 2
+      ? "Even when you have time off, it sounds like your mind often stays at work. " + insight
+      : insight;
     byId("step").hidden = true;
     byId("result").hidden = false;
     byId("score").focus();
@@ -1600,16 +1612,24 @@ body:has(.recovery) #sohlara-wa-standalone, body:has(.recovery) .sohlara-contact
 
   byId("start").hidden = false;
   byId("start").onclick = showQuestion;
-  byId("step").onsubmit = event => {
-    event.preventDefault();
-    const selection = byId("options").querySelector("input:checked");
-    if (!selection) return;
-    answers[current] = Number(selection.value);
-    if (current === questions.length - 1) return showScore();
-    current++;
-    showQuestion();
-  };
+  let advancing = false;
+  choices.forEach(choice => choice.addEventListener("click", event => {
+    if (advancing || event.detail > 1) return;
+    advancing = true;
+    answers[current] = Number(choice.value);
+    choices.forEach(option => option.setAttribute("aria-pressed", String(option === choice)));
+    window.setTimeout(() => {
+      if (current === questions.length - 1) {
+        showScore();
+      } else {
+        current++;
+        showQuestion();
+      }
+      advancing = false;
+    }, 260);
+  }));
   byId("back").onclick = () => {
+    if (advancing) return;
     if (current > 0) {
       current--;
       showQuestion();
