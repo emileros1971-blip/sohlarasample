@@ -458,6 +458,31 @@ body:has(#mobile-menu-toggle[aria-expanded="true"]) .home-contact-stack {
 .recovery-card p {line-height:1.55;margin:.6rem 0}
 .recovery-card [hidden] {display:none!important}
 .recovery-card .rq-action {display:inline-flex;align-items:center;justify-content:center;background:#174d76;color:white;border-radius:99px;padding:.82rem 1.35rem;text-decoration:none;font-weight:700;margin:.75rem .4rem 0 0;cursor:pointer}
+/* Completed assessment */
+.recovery:has(#rq-result:not([hidden])) .recovery-intro {display:none}
+.recovery:has(#rq-result:not([hidden])) .recovery-inner {display:block;max-width:660px}
+.recovery .recovery-card:has(#rq-result:not([hidden])) {margin:0;background:#fcfdf9;padding:clamp(20px,4vw,36px);color:#163243}
+.result-head {display:flex;align-items:center;justify-content:space-between;gap:12px}
+#rq-result #rq-score {line-height:1.1;font-family:inherit;font-size:clamp(1.7rem,5vw,3rem);font-weight:750;margin:.25rem 0}
+#rq-band {display:inline-block;background:#f4d0ae;border-radius:8px;padding:2px 9px}
+#rq-band[data-level="0"] {background:#dcece0}
+#rq-band[data-level="2"] {background:#f0c1ad}
+.gauge {position:relative;width:28%;max-width:145px;flex-shrink:0}
+.gauge svg {width:100%;display:block}
+.gauge b {position:absolute;bottom:9%;left:0;right:0;text-align:center;font-size:clamp(15px,3vw,23px)}
+#rq-result h3 {font-size:clamp(1.1rem,3vw,1.45rem);line-height:1.2;font-weight:750;color:#12383c}
+#rq-result p {line-height:1.45}
+.next-steps {background:#e5efee;border-radius:15px;padding:15px 18px;margin:16px 0}
+.next-steps ul {list-style:none;padding:0;margin:7px 0 0}
+.next-steps li {padding-left:22px;position:relative;font-size:.95rem;line-height:1.4;margin-top:3px}
+.next-steps li::before {content:"✓";position:absolute;left:0;color:#156a60;font-weight:bold}
+.benefits {display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0;text-align:center;line-height:1.25;font-size:.9rem}
+.benefits div {padding:0 6px}.benefits div+div {border-left:1px solid #d5be95}
+.benefits svg {width:28px;height:28px;color:#a67225;margin:0 auto 6px;display:block}
+#rq-result .call-link,#rq-result .retreat-link {display:flex;width:fit-content;max-width:100%;margin:8px auto;padding:10px 18px;border:2px solid #07494e;border-radius:30px;font-weight:700;text-decoration:none;text-align:center;line-height:1.2;min-height:44px;align-items:center;justify-content:center}
+.call-link {background:#07494e;color:white}.retreat-link {color:#07494e}
+#rq-result small {display:block;text-align:center;color:#49615f;font-size:.8rem;margin-top:14px}
+#rq-result .rq-back {display:block;margin:auto;font-size:.85rem}
 .recovery-card .rq-action:disabled {opacity:.5;cursor:default}
 .recovery-card .rq-back {color:#234e50;text-decoration:underline;text-underline-offset:3px;padding:.65rem .1rem;margin-right:1rem}
 .recovery-card label {display:flex;align-items:center;gap:.7rem;border:1px solid #9cb5ae;border-radius:12px;padding:.7rem 1rem;cursor:pointer}
@@ -949,15 +974,25 @@ body:has(.recovery) #sohlara-wa-standalone, body:has(.recovery) .sohlara-contact
 
       </div>
       <div id="rq-result" hidden>
-        <p class="recovery-kicker">Your recovery score</p>
-        <h2 tabindex="-1" id="rq-score" class="font-display"></h2>
-        <p><strong id="rq-band"></strong></p>
+        <div class="result-head">
+          <div><span class="recovery-kicker">Your recovery score</span>
+            <h2 tabindex="-1" id="rq-score"></h2><strong id="rq-band"></strong>
+          </div>
+          <div class="gauge" aria-hidden="true">
+            <svg viewBox="0 0 120 68" fill="none"><path d="M8 60a52 52 0 0 1 104 0" stroke="#d4e1df" stroke-width="13"/><path id="rq-arc" d="M8 60a52 52 0 0 1 104 0" pathLength="36" stroke="#075257" stroke-width="13"/></svg>
+            <b id="rq-meter"></b>
+          </div>
+        </div>
         <p id="rq-insight"></p>
-        <p class="recovery-note">Higher scores reflect more frequent strain. These ranges are for reflection only.</p>
-        <p>On Sohlara’s Five-Day Reset in Tenerife, there’s time for guided breathwork, gentle yoga and quiet between sessions.</p>
-        <p>On a free 15-minute call, we’ll walk you through a typical day and talk about what you’d want from your stay.</p>
-        <a class="rq-action" href="https://wa.me/34690227210?text=Hi%20Sohlara%20Retreats%2C%20I%27d%20like%20to%20arrange%20a%20free%2015-minute%20discovery%20call." target="_blank" rel="noopener noreferrer">Arrange my free call on WhatsApp</a>
-        
+        <section class="next-steps"><h3>What you can do now</h3>
+          <ul><li id="rq-tip"></li><li>Set aside ten minutes for a walk or gentle movement.</li><li>Keep a little quiet time in your evening.</li></ul>
+        </section>
+        <h3>Ready to feel calmer, clearer and more rested?</h3>
+        <p>Join Sohlara’s Five-Day Reset in Tenerife for guided breathwork, gentle yoga and time to switch off.</p>
+        <div class="benefits"><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20C6 20 3 16 2 11c4 0 7 2 10 6 3-4 6-6 10-6-1 5-4 9-10 9Zm0-3c-4-4-4-8 0-13 4 5 4 9 0 13Z"/></svg>Guided sessions</div><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21c4-5 5-10 5-13m0 0C8 3 5 5 2 8c5-2 7-1 10 0Zm0 0c3-6 7-5 10 0-4-2-7-2-10 0Zm0 0c5 0 7 3 7 7-2-3-4-5-7-7Z"/></svg>Time in Tenerife</div><div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19h18M5 16v-3m6 3v-5m6 5V9M3 10l6-4 4 2 7-6m-5 0h5v5"/></svg>Tools to take home</div></div>
+        <a class="call-link" href="https://wa.me/34690227210?text=Hi%20Sohlara%2C%20I%27d%20like%20to%20arrange%20a%20free%2015-minute%20discovery%20call." target="_blank" rel="noopener noreferrer">Arrange my free 15-min call on WhatsApp</a>
+        <a class="retreat-link" href="https://sohlararetreats.com/retreats/5-day-reset/">Explore the Sohlara Retreat</a>
+        <small>For personal reflection only. Higher scores indicate more frequent strain.</small>
         <button type="button" class="rq-back" id="rq-restart">Take it again</button>
       </div>
     </div>
@@ -1595,11 +1630,20 @@ body:has(.recovery) #sohlara-wa-standalone, body:has(.recovery) .sohlara-contact
   function showScore() {
     const total = answers.reduce((sum, answer) => sum + answer, 0);
     const bands = [
-      ["Lower reported strain", "Which part of your routine helps you recharge most? Think about how you could protect that time during a busy week."],
-      ["Elevated strain", "You’ve noticed some demands carrying over into your downtime. Choose one small boundary you could try this week, such as setting a time to put work messages away."],
+      ["Lower reported strain", "Your answers suggest you usually find room to recharge. Think about what helps you unwind when life gets busy."],
+      ["Elevated strain", "You’ve noticed some demands carrying over into your downtime."],
       ["High reported strain", "You’ve described frequent strain. If this has been persistent or is affecting daily life, consider talking with a qualified healthcare professional about support."]
     ];
-    const [band, insight] = bands[total < 12 ? 0 : total < 24 ? 1 : 2];
+    const level = total < 12 ? 0 : total < 24 ? 1 : 2;
+    const [band, insight] = bands[level];
+    byId("meter").textContent = total + "/36";
+    byId("arc").setAttribute("stroke-dasharray", total + " 36");
+    byId("band").dataset.level = level;
+    byId("tip").textContent = [
+      "Protect one part of your routine that already helps you recharge.",
+      "Set a time to switch off work messages this week.",
+      "Ask someone you trust for help with one demand this week."
+    ][level];
     byId("score").textContent = total + " out of 36";
     byId("band").textContent = band;
     byId("insight").textContent = answers[1] >= 2 && answers[7] >= 2
@@ -1607,7 +1651,8 @@ body:has(.recovery) #sohlara-wa-standalone, body:has(.recovery) .sohlara-contact
       : insight;
     byId("step").hidden = true;
     byId("result").hidden = false;
-    byId("score").focus();
+    byId("score").focus({preventScroll:true});
+    byId("score").scrollIntoView({block:"start"});
   }
 
   byId("start").hidden = false;
