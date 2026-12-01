@@ -18,14 +18,13 @@ a,button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outlin
 #rq-options{display:grid;grid-template-columns:1fr 1fr;gap:7px;border:0}.rq-choice{background:white;border:1px solid #a3b8b2;border-radius:9px;min-height:45px;padding:6px;color:#163d42}.rq-choice[aria-pressed=true]{background:#c9e6d9;border-color:#235b51}
 progress{width:100%;accent-color:#196761;height:7px;margin:3px 0 13px}small{display:block;text-align:center;color:#506460;font-size:.78rem;margin-top:14px}.wa{position:fixed;bottom:6px;right:4px;width:48px;height:48px}.wa img{width:100%;height:100%}#rq-restart{display:block;margin:auto}
 @media(max-width:480px){main{width:94%;border-radius:20px;margin-bottom:58px}.wa{width:40px;height:40px}.benefits{font-size:.77rem}.call-link{font-size:.94rem}}
-.ornament{position:absolute;top:97%;left:44%;width:14%;color:#aa792d}.next-steps h3 svg{display:inline-block;width:22px;height:22px;vertical-align:middle;color:#177667}.call-link svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;flex:none;margin-right:8px}</style></head><body><main aria-label="Sohlara Recovery Score"><section id="rq-welcome">
+.ornament{position:absolute;top:97%;left:44%;width:14%;color:#aa792d}.next-steps h3 svg{display:inline-block;width:22px;height:22px;vertical-align:middle;color:#177667}.call-link svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;flex:none;margin-right:8px}#rq-step{margin-top:16px}#rq-options{background:transparent;padding:0;margin:10px 0}</style></head><body><main aria-label="Sohlara Recovery Score"><section id="rq-welcome">
 <div class="result-head"><div><span class="recovery-kicker">Example recovery score</span><h2>20 out of 36</h2><strong>Elevated strain</strong></div><div class="gauge" aria-hidden="true">
             <svg viewBox="0 0 120 68" fill="none"><path d="M8 60a52 52 0 0 1 104 0" stroke="#d4e1df" stroke-width="13"/><path stroke-dasharray="20 36" d="M8 60a52 52 0 0 1 104 0" pathLength="36" stroke="#075257" stroke-width="13"/></svg>
             <b>20/36</b><span class="ornament"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20C6 20 3 16 2 11c4 0 7 2 10 6 3-4 6-6 10-6-1 5-4 9-10 9Zm0-3c-4-4-4-8 0-13 4 5 4 9 0 13Z"/></svg></span>
           </div></div>
 <p>This example shows how everyday demands can carry over into downtime. Where do you stand?</p>
-<div class="next-steps"><h1>Find your own recovery score</h1><ul><li>Answer 12 quick questions about work and rest.</li><li>See your personal score and what you can do now.</li></ul>
-<button id="rq-start" type="button" hidden>Start my free quiz</button><noscript>Enable JavaScript to take the quiz.</noscript></div></section>      <div id="rq-step" hidden>
+<noscript>Enable JavaScript to take the quiz.</noscript></section>      <div id="rq-step" hidden>
         <p id="rq-count" class="recovery-kicker"></p>
         <progress id="rq-progress" max="12" value="0" aria-label="Quiz progress"></progress>
         <h2 id="rq-question" tabindex="-1" class="font-display"></h2>
@@ -79,15 +78,17 @@ progress{width:100%;accent-color:#196761;height:7px;margin:3px 0 13px}small{disp
   const choices = Array.from(byId("options").querySelectorAll(".rq-choice"));
   let current = 0;
 
-  function showQuestion() {
+  function showQuestion(moveFocus = true) {
     byId("restart").hidden = true;
-    byId("welcome").hidden = true;
+    byId("welcome").hidden = current > 0;
+    byId("back").hidden = current === 0;
     byId("result").hidden = true;
     byId("step").hidden = false;
     byId("count").textContent = "Question " + (current + 1) + " of " + questions.length;
     byId("progress").value = current + 1;
     byId("question").textContent = questions[current];
     choices.forEach(choice => choice.setAttribute("aria-pressed", String(Number(choice.value) === answers[current])));
+    if (!moveFocus) return;
     byId("question").focus({preventScroll: true});
     byId("count").scrollIntoView({block: "start", behavior: "instant"});
   }
@@ -121,8 +122,7 @@ progress{width:100%;accent-color:#196761;height:7px;margin:3px 0 13px}small{disp
     byId("score").scrollIntoView({block:"start"});
   }
 
-  byId("start").hidden = false;
-  byId("start").onclick = showQuestion;
+  showQuestion(false);
   let advancing = false;
   choices.forEach(choice => choice.addEventListener("click", event => {
     if (advancing || event.detail > 1) return;
@@ -140,15 +140,9 @@ progress{width:100%;accent-color:#196761;height:7px;margin:3px 0 13px}small{disp
     }, 260);
   }));
   byId("back").onclick = () => {
-    if (advancing) return;
-    if (current > 0) {
-      current--;
-      showQuestion();
-    } else {
-      byId("step").hidden = true;
-      byId("welcome").hidden = false;
-      byId("start").focus();
-    }
+    if (advancing || current === 0) return;
+    current--;
+    showQuestion();
   };
   byId("restart").onclick = () => {
     answers.fill(null);
