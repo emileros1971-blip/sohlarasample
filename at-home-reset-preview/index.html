@@ -1,14 +1,615 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sohlara Reset · Approval preview</title><style>@font-face{font-family:Montserrat;src:url(https://sohlararetreats.com/static/site/design/fonts/montserrat-sohlara.woff2)}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:2rem}body{margin:0;color:#11332f;background:#fbfaf6;font:1rem/1.65 Montserrat,Arial,sans-serif}h1,h2,h3,p{margin:0 0 1rem}h1,h2,h3{line-height:1.08;letter-spacing:-.045em}h1{font-size:clamp(2.8rem,5.7vw,5.8rem);font-weight:550}h2{font-size:clamp(2rem,4vw,3.8rem);font-weight:540}h3{font-size:1.45rem}a{color:inherit}header,footer{background:#0e302d;color:white}header .wrap,footer .wrap,.row{display:flex;align-items:center;justify-content:space-between;gap:1rem}.wrap{max-width:1220px;margin:auto;padding-inline:clamp(1.25rem,5vw,5rem)}header .wrap{min-height:74px}header img{width:128px;display:block}nav{display:flex;align-items:center;gap:1.8rem}nav a{text-decoration:none}.btn,button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:4rem;padding:.95rem 1.55rem;font:600 1rem/1.25 Montserrat,Arial;color:#13312d;background:#ffbc49;cursor:pointer}.btn:hover,button:hover{background:#ffd082}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b77414;outline-offset:3px}.hero{position:relative;background:#173b33;color:white;isolation:isolate}.hero:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,35,32,.92),rgba(8,35,32,.62) 49%,rgba(8,35,32,.05)),url(https://sohlararetreats.com/static/site/design/concept/img/outside-relaxing-area-7.jpg) center 55%/cover}.hero .wrap{padding-block:clamp(4rem,9vw,8rem)}.hero h1{max-width:740px}.hero p{max-width:570px;font-size:1.12rem}.eyebrow{letter-spacing:.16em;font-size:.8rem!important;font-weight:650;text-transform:uppercase;margin-bottom:1.35rem}.hero small{display:block;margin-top:1rem}.section{padding-block:clamp(3rem,7vw,6rem)}.split{display:grid;grid-template-columns:1fr 1.12fr;gap:clamp(2rem,6vw,6rem);align-items:start}.photo{width:100%;height:clamp(16rem,35vw,32rem);object-fit:cover;border-radius:20px}.dark{background:#123833;color:white}.sand{background:#f1ecdf}.days{list-style:none;padding:0;margin:0}.days li{display:grid;grid-template-columns:3.6rem 1fr;gap:1rem;border-top:1px solid #9faea2;padding:.8rem 0}.days span{font-size:.87rem;font-weight:650}.days strong{display:block}.note,small{font-size:.88rem}.panel{padding:clamp(1.4rem,4vw,3rem);background:white;border:1px solid #d5dad3;border-radius:24px}.price{font-size:2.4rem;font-weight:650}.price del{font-size:1.25rem;color:#63736c;font-weight:400}.lines{padding-left:1.2rem}.lines li{padding-bottom:.5rem}details{border-bottom:1px solid #bdc9c0;padding:1rem 0}summary{cursor:pointer;font-weight:600}details p{margin:1rem 0 0}.check{display:flex;align-items:flex-start;gap:.8rem;padding:1rem;border:1px solid #c5d0c8;border-radius:12px;margin:1.2rem 0}.check input{width:20px;height:20px;flex-shrink:0}.panel button{width:100%}footer .wrap{padding-block:1.4rem;flex-wrap:wrap;font-size:.85rem}.sample{border-left:3px solid #f4b745;padding-left:1rem}blockquote{font-size:clamp(1.45rem,3vw,2.4rem);line-height:1.3;margin:1.5rem 0}.preview{font-size:.82rem;color:#50645a}main:focus{outline:none}@media(max-width:720px){.split{grid-template-columns:1fr}.hero:before{background-image:linear-gradient(90deg,rgba(8,35,32,.88),rgba(8,35,32,.4)),url(https://sohlararetreats.com/static/site/design/concept/img/outside-relaxing-area-7.jpg)}header .wrap{min-height:64px}nav a:not(.btn){display:none}nav .btn{font-size:.88rem;padding:.7rem 1rem}.photo{height:20rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Sohlara 7-Day At-Home Reset · Client preview</title><link rel="icon" href="https://sohlararetreats.com/static/site/brand/favicon-2026.ico" sizes="48x48"><link rel="icon" type="image/png" href="https://sohlararetreats.com/static/site/brand/sohlara-icon-512.png" sizes="512x512"><link rel="apple-touch-icon" href="https://sohlararetreats.com/static/site/brand/apple-touch-icon-2026.png"><link rel="stylesheet" href="https://sohlararetreats.com/static/site/design/concept/home.css?v=1796307850"><style>
+  /* The header in Deep, like every other page (site/_header.html) and the /offer/1plus1/ mockup, asked for on 4 Dec 2026:
+     a solid bar instead of glass over the film. On phones the music button is an icon like the menu so the brand fits. */
+  .nav,.nav.over,.nav.scrolled{background:#0c2f2b;-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav.over .brand,.nav.over nav ul,.nav.over .wa,.nav.over .burger,.nav.over .snd{background:none;border-color:transparent;
+    -webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none}
+  .nav.over .brand{padding:0;border:0}
+  .nav .brand span{padding:5px 0 5px 18px;border-left:1px solid rgba(255,255,255,.45);border-radius:0;background:none;color:#fff;
+    font-size:12.5px;font-weight:500;letter-spacing:.32em}
+  .nav ul a,.nav.over nav ul a,.nav .wa{color:rgba(255,255,255,.86)}
+  .nav ul a:hover,.nav .wa:hover{background:rgba(255,255,255,.08);color:#fff}
+  .nav .burger,.nav.over .burger{border:0;background:none;color:#fff}
+  .nav .snd,.nav.over .snd{border:1px solid rgba(255,255,255,.3);background:none;color:#fff}
+  .nav .snd[aria-pressed="true"],.nav.over .snd[aria-pressed="true"]{border-color:#fff;background:#fff;color:#0c2f2b}
+  .nav :focus-visible{outline-color:#fab53c}
+  @media (min-width:340px){.nav .brand span{display:inline-block}}
+  @media (max-width:479px){
+    .nav .wrap{gap:4px}
+    .nav .brand{gap:14px}
+    .nav .brand span{padding-left:14px}
+    .nav .snd,.nav.over .snd{width:40px;height:40px;margin-left:auto;border-color:transparent}
+    .nav .burger{width:40px;height:40px;margin:0 -8px 0 0}
+  }
+  @media (max-width:379px){.nav .brand img{height:32px}}
+  /* The film starts under the solid header instead of behind it, so the head of the woman in it isn't cut off (4 Dec
+     2026): home.css pulls the hero up by the header's 76px, this puts it back and takes the 76px off its height and top
+     padding, so the hero still ends where it did. On wide screens the film is cropped from the bottom, not the top. */
+  .hero{margin-top:0;min-height:max(524px,min(calc(100svh - var(--ann-h,41px) - 76px),1004px))}
+  .hero .wrap{padding-top:36px}
+  .hero-media img,.hero-media video{object-position:50% 25%}
+  @media (min-width:860px){.hero .wrap{padding-top:48px}}
+  @media (min-width:860px) and (max-height:760px){.hero .wrap{padding-top:20px}}
+  /* The announcement above the header a little bigger (4 Dec 2026). */
+  .ann{font-size:15px}
+  </style><link rel="stylesheet" href="funnel.css"><style>@font-face{font-family:Montserrat;src:url(montserrat.woff2);font-weight:100 900;font-display:swap}</style><script>
+(function(w,d){
+  if(w.SohlaraConsent)return;
+  var NAME='cookie_consent',MAX_AGE=31536000,CATS=['preferences','statistics','marketing'];
+  // First-party cookies each optional category leaves behind.
+  var OWNED={statistics:/^(_ga($|_)|_gid$|_gat|vid$)/,marketing:/^(_gcl_|_gac_|_fbp$|_fbc$)/};
+  function read(){
+    var m=d.cookie.match(/(?:^|;\s*)cookie_consent=([01]{3})(?:;|$)/);
+    return m?{preferences:m[1][0]==='1',statistics:m[1][1]==='1',marketing:m[1][2]==='1'}:null;
+  }
+  var state=read();
+  function allows(cat){return cat==='necessary'||!!(state&&state[cat]);}
 
-#days .photo {
-  height: auto;
-  aspect-ratio: 4 / 5;
-  object-position: 50% 20%;
-}
- [hidden]{display:none!important}.pending{font-size:.9rem;font-style:italic}.sticky{position:sticky;bottom:0;padding:.6rem 4%;background:#fff;text-align:right;box-shadow:0 -1px 5px #0001}.panel input:not([type=checkbox]){width:100%;padding:.7rem;margin-bottom:.6rem}.dark a{color:inherit}.dark .btn{color:#13312d}#days .photo{height:auto;aspect-ratio:4/5;object-position:50% 20%}</style><header><div class="wrap"><a href="#sales"><img width="128" height="38" alt="Sohlara" src="https://sohlararetreats.com/static/site/design/concept/img/sohlara-logo.svg"></a><nav><a href="#days">Your seven days</a><a href="#included">What’s included</a><a class="btn" id="topbuy" href="#checkout">€22</a></nav></div></header><main id="sales"><section class="hero"><div class="wrap section"><p class="eyebrow">For the people who look after everyone, and are running low.</p><h1>Seven mornings to stop running on empty.</h1><p>A holiday helps for a week. Then Monday comes back. The 7-Day Sohlara Reset is the daily practice our founder pieced together after years of searching, and the one we use at our retreat in Tenerife. One short session a day, at home.</p><p class="eyebrow">50% off at launch</p><p class="price">€22 <del>€44</del></p><a class="btn" href="#checkout">Start my 7 days — €22</a><small>One payment · Instant access</small></div></section><div class="wrap"><ul class="lines"><li>7 guided daily sessions</li><li>3 guided audios, morning breathwork and an evening wind-down</li><li>A printable 7-day journal</li><li>Opens on your phone the minute you pay</li></ul></div><section class="sand"><div class="wrap section split"><h2>Does this sound like your week?</h2><div><p>You close your eyes at night and your mind is still in the inbox. You snap at something small, then carry the guilt all evening. Sunday afternoon already feels like Monday. You take a weekend off and need another one to get over it. Someone asks how you are. You say “fine, just busy.”</p><p>Nothing about this makes you weak. It’s what a life with no daily space of your own feels like after a while.</p></div></div></section><section class=""><div class="wrap section split"><h2>Why rest hasn’t been sticking</h2><div><p>A holiday is an event. You go, you rest, you come home, and within days the old pace is back. At our retreats we teach something smaller: a few minutes each morning to breathe, move and notice how you actually are. Small enough to do on a Tuesday. Repeated, it becomes yours.</p></div></div></section><section id="days" class="wrap section split"><div><h2>Your seven days</h2><img class="photo" src="https://sohlararetreats.com/static/site/design/concept/img/duo-yoga-2.jpg" alt="Seated yoga practice at Sohlara"></div><div><ol class="days"><li><span>Day 1</span><div><strong>Check in with yourself</strong>How you really feel, and where your energy goes</div></li><li><span>Day 2</span><div><strong>Know your stress patterns</strong>Map the moments that wind you up</div></li><li><span>Day 3</span><div><strong>Pause and breathe</strong>A guided breathing audio you can use anywhere</div></li><li><span>Day 4</span><div><strong>Move gently</strong>15-minute restorative yoga and mobility</div></li><li><span>Day 5</span><div><strong>Quiet the noise</strong>Guided meditation and journal prompts</div></li><li><span>Day 6</span><div><strong>Find your rhythm</strong>Sleep, food and evenings: choose one small change</div></li><li><span>Day 7</span><div><strong>Build your reset plan</strong>Turn what worked into a plan you’ll keep</div></li></ol><p>Each day takes about [DAILY-MINUTES] minutes. Miss one and pick up the next.</p></div></section><section class="dark"><div class="wrap section split"><h2>Why I built this</h2><div><blockquote>I built more than twenty companies. I had completely forgotten how to take care of the person building them.</blockquote><p>When I was heading for burnout, I tried everything: doctors, therapists, supplements, courses, and trips to India, Peru and Tibet. I spent hundreds of thousands of euros. Some of it helped, for a while. Then it faded.</p><p>What finally worked was simple: a few small practices for breath, body and mind, done every day.</p><p>Healing is not an event. It’s a practice.</p><p>These seven days are where that practice starts. I built it so you don’t have to start from zero.</p><strong>Matheo Sohl</strong><p>Founder of Sohlara, writing from Tenerife</p><p class="pending">Photo of Matheo in Tenerife pending.</p></div></div></section><section class=""><div class="wrap section split"><h2>Who guides your seven days</h2><div><p>The same small team that looks after guests at our 7-Day Reset Retreat in Tenerife.</p><h3>Matheo · Trainer &amp; coach</h3><p>Founder of Sohlara, 15+ years of meditation practice. Leads the meditations and your Day 7 plan.</p><h3>Dr. Amandah Sohl · On-site doctor</h3><p>20+ years in medicine, trained in traditional Eastern practices. Leads Day 6: sleep, food and daily rhythm.</p><h3>Daniela · Yoga &amp; breathwork</h3><p>200-hour certified yoga teacher. Seven years in corporate jobs in the UK before she taught. Leads breathing and movement.</p><p class="pending">Guide assignments and portraits pending confirmation.</p></div></div></section><section class="sand"><div class="wrap section split"><h2>Try a minute first</h2><div><strong>Morning breathing · 60-second sample from Day 3</strong><p class="pending">Audio file pending.</p><strong>Journal preview · The Day 1 page</strong><p class="pending">Journal page pending.</p></div></div></section><div id="included"><section class=""><div class="wrap section split"><h2>Everything you get</h2><div><ul class="lines"><li>7 guided daily sessions</li><li>3 guided audio meditations</li><li>A 10-minute morning breathing practice</li><li>An evening relaxation audio for the hour before bed</li><li>A 15-minute gentle movement video</li><li>A printable 7-day journal</li><li>Your personal reset plan for after day 7</li><li>Phone, tablet or computer, yours to keep [ACCESS-TERMS]</li></ul><p class="eyebrow">50% off at launch</p><p class="price">€22 <del>€44</del></p><p>One payment. Half the regular €44, for launch only.</p><p>What took our founder years and hundreds of thousands of euros to piece together starts here, for the price of a lunch.</p><a class="btn" href="#checkout">Start my 7 days — €22</a></div></div></section></div><section class="sand"><div class="wrap section split"><h2>What people say</h2><div><p class="pending">Reserved for a captioned guest video (45–60 seconds) and three verified guest quotes with names, photos and permission. Hide until supplied.</p></div></div></section><section class=""><div class="wrap section split"><h2>Our promise</h2><div><p>Do the first few days. If the Reset isn’t for you, email us within [REFUND-TERMS] and we’ll refund your €22. No form, no reason needed.</p></div></div></section><section class="sand"><div class="wrap section split"><h2>Questions</h2><div><details><summary>How long does each day take?</summary><p>About [DAILY-MINUTES] minutes. Morning or evening, your choice.</p></details><details><summary>What if I miss a day?</summary><p>Pick up where you left off. The programme waits for you.</p></details><details><summary>Do I need an app or equipment?</summary><p>No. It opens in your browser. A mat or towel for Day 4 is enough.</p></details><details><summary>Is this therapy?</summary><p>No. It’s a wellbeing programme of breathing, gentle movement, rest and reflection, not medical or psychological treatment. If you’ve felt low, anxious or exhausted for a long time, please talk to your doctor or a mental-health professional.</p></details><details><summary>How do I get a refund?</summary><p>Email [SUPPORT-EMAIL] within [REFUND-TERMS]. No questions asked.</p></details></div></div></section><section class="dark"><div class="wrap section split"><h2>Seven mornings, starting tomorrow.</h2><div><p>50% off at launch: €22 instead of €44. One short practice each day, from a retreat in Tenerife to your kitchen table.</p><a class="btn" href="#checkout">Start my 7 days — €22</a><p>And when you’re ready for more, our 7-Day Reset Retreat in Tenerife will be there.</p></div></div></section><footer><div class="wrap"><span>[COMPANY NAME, ADDRESS, VAT NUMBER]</span><a href="https://sohlararetreats.com/privacy-policy/">Privacy</a><a href="https://sohlararetreats.com/terms-conditions/">Terms</a><small>The 7-Day Sohlara Reset supports everyday wellbeing and is not a substitute for medical or psychological care.</small></div></footer><aside class="sticky">€22 · 50% off at launch <a class="btn" href="#checkout">Start my 7 days — €22</a></aside></main><main id="checkout" hidden><div class="wrap section split"><div><p class="eyebrow">Sohlara Retreats</p><h1>You’re one step from Day 1.</h1><p class="eyebrow">50% off at launch</p><p class="price">€22 <del>€44</del></p><h3>The 7-Day Sohlara Reset</h3><p>Instant access · incl. VAT [VAT]</p></div><form class="panel" id="order"><p class="preview">Approval preview · Sample order only</p><label>Email<input type="email" placeholder="guest@example.com" disabled></label><label>First name<input placeholder="Guest" disabled></label><p>Apple Pay · Google Pay · Card</p><p class="pending">Payment methods shown for review.</p><label class="check"><input id="evening" type="checkbox"><span><strong>Yes, add the Evening Wind-Down Pack for €9</strong><br>Three extra guided audios for the hour before bed, plus a printable evening ritual card for your bedside table. For the nights your head is still running at 11pm. One payment, added to your order now.</span></label><p>Order total <output id="total" aria-live="polite">€22</output></p><button>Start my 7 days</button><small>Instant access by email · [REFUND-TERMS] money-back promise · Secure payment</small><label class="check"><input type="checkbox"><span>Send me occasional emails about Sohlara retreats and new programmes. Unsubscribe any time.</span></label></form></div></main><main id="thanks" hidden><div class="wrap section"><p class="eyebrow">Sample confirmation · <span id="receipt"></span></p><h1>You’re in. Day 1 is waiting.</h1><p>Your login details are on their way to your inbox. You can also start right now.</p><details><summary>Open Day 1</summary><p>Preview only · Programme access and delivery email pending.</p></details><p>Tip: pick a time for tomorrow morning and put it in your calendar now. It takes ten seconds.</p><p class="pending">Welcome video from Matheo in Tenerife · 60–90 seconds · pending.</p></div><section class="sand"><div class="wrap section split"><h2>Seven days at home is the start. Seven days in Tenerife is the deep version.</h2><div><p>The 7-Day Reset Retreat is the same practice you’re starting today, with everything else taken care of: 7 days and 6 nights in the Sohlara Caves or the Stone House, two meals a day, the morning programme, and the Sohlara app to keep going at home.</p><img class="photo" src="https://sohlararetreats.com/static/site/design/concept/img/cave-accomodation-11.jpg" alt="Sleeping alcove at Sohlara Caves"><ul class="lines"><li>Yin yoga, breathwork and meditation every morning</li><li>Brunch and dinner every day, vegetarian or vegan</li><li>A free group excursion on Thursdays</li><li>Sauna, cold plunge and jacuzzi</li></ul><p>Your team in Tenerife: Matheo, trainer &amp; coach · Dr. Amandah, on-site doctor · Daniela, yoga &amp; breathwork.</p><strong>From €897 per person · Open all year · Arrive on any day</strong></div></div></section><section class="dark"><div class="wrap section split"><h2>1+1: bring someone, they stay free</h2><div><p class="price">€897 for two <del>€1,794</del></p><p>Book the 7-Day Reset Retreat by 1 January 2027 and the second person stays free, in a shared cave room.</p><p>Want privacy? The Stone House has only three private rooms. Until 1 January a double costs the single price: €1,394 for two instead of €1,947.</p><p>For arrivals until 31 March 2027, except 20 December to 5 January.</p><p>Seven days in Tenerife, and the person you bring stays free. Not sure yet? Ask us anything on WhatsApp first, with no pressure to book.</p><a class="btn" href="https://sohlararetreats.com/book-your-reset/?room=cave-4&amp;units=2">Book with 1+1</a><p>20% holds your place. Pay the rest when you arrive. Arrive from 6 January at the normal price; festive nights cost 50% more.</p><a href="https://wa.me/34690227210">Questions? Ask us on WhatsApp</a></div></div></section></main><script>const views = [...document.querySelectorAll('main')];
-const evening = document.querySelector('#evening');
-function total(){return evening.checked?'€31':'€22'}
-evening.onchange=()=>document.querySelector('#total').textContent=total();
-document.querySelector('#order').onsubmit=e=>{e.preventDefault();location.hash=evening.checked?'thanks-pack':'thanks'};
-function route(){const hash=location.hash.slice(1);const page=hash==='checkout'?'checkout':hash.startsWith('thanks')?'thanks':'sales';views.forEach(v=>v.hidden=v.id!==page);document.querySelector('#receipt').textContent=hash==='thanks-pack'?'€31 with Evening Wind-Down Pack':'€22 Reset';document.querySelector('#topbuy').hidden=page!=='sales';if(['days','included'].includes(hash)){document.getElementById(hash).scrollIntoView()}else{window.scrollTo(0,0)}}
-addEventListener('hashchange',route);route();</script></html>
+  w.dataLayer=w.dataLayer||[];
+  function gtag(){w.dataLayer.push(arguments);}
+  function google(){
+    var a=allows('statistics')?'granted':'denied',m=allows('marketing')?'granted':'denied';
+    return {analytics_storage:a,ad_storage:m,ad_user_data:m,ad_personalization:m};
+  }
+  gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+  if(state)gtag('consent','update',google());
+
+  function expire(name){
+    var parts=location.hostname.split('.'),i;
+    d.cookie=name+'=; Max-Age=0; path=/';
+    for(i=0;i<parts.length-1;i++)d.cookie=name+'=; Max-Age=0; path=/; domain=.'+parts.slice(i).join('.');
+  }
+  function forget(){
+    d.cookie.split(';').forEach(function(c){
+      var name=c.split('=')[0].trim();
+      Object.keys(OWNED).forEach(function(cat){if(!allows(cat)&&OWNED[cat].test(name))expire(name);});
+    });
+  }
+
+  // Inert scripts become real ones in document order; a classic external script
+  // (no async/defer) holds the queue until it has loaded, as the parser would.
+  var queue=[],waiting=false;
+  function activate(){
+    var list=d.querySelectorAll('script[type="text/plain"][data-cc-category]'),i;
+    for(i=0;i<list.length;i++){
+      if(!list[i].ccQueued&&allows((list[i].getAttribute('data-cc-category')||'').toLowerCase())){list[i].ccQueued=1;queue.push(list[i]);}
+    }
+    run();
+  }
+  function run(){
+    while(!waiting&&queue.length){
+      var old=queue.shift(),s=d.createElement('script'),i,a;
+      for(i=0;i<old.attributes.length;i++){
+        a=old.attributes[i];
+        if(a.name!=='type'&&a.name!=='data-cc-type')s.setAttribute(a.name,a.value);
+      }
+      if(old.getAttribute('data-cc-type'))s.type=old.getAttribute('data-cc-type');
+      if(old.hasAttribute('src')){
+        if(!old.hasAttribute('async')&&!old.hasAttribute('defer')){
+          s.async=false;waiting=true;
+          s.onload=s.onerror=function(){waiting=false;run();};
+        }
+        old.parentNode.replaceChild(s,old);
+      }else{
+        s.text=old.text;
+        // A late document.write would wipe the page: ignore it.
+        if(d.readyState!=='loading')d.write=d.writeln=function(){};
+        old.parentNode.replaceChild(s,old);
+        delete d.write;delete d.writeln;
+      }
+    }
+  }
+
+  function set(choice){
+    var had=state;
+    state={};
+    CATS.forEach(function(c){state[c]=!!(choice&&choice[c]);});
+    var value=CATS.map(function(c){return state[c]?'1':'0';}).join('');
+    d.cookie=NAME+'='+value+'; Max-Age='+MAX_AGE+'; path=/; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'');
+    gtag('consent','update',google());
+    if(had&&had.marketing&&!state.marketing&&typeof w.fbq==='function'){try{w.fbq('consent','revoke');}catch(e){}}
+    w.dataLayer.push({event:'cookie_consent_update',cookie_consent:{preferences:state.preferences,statistics:state.statistics,marketing:state.marketing}});
+    forget();
+    activate();
+    // Same-origin iframes (the embedded lead form) pick the new choice up too.
+    for(var i=0;i<w.frames.length;i++){try{var f=w.frames[i].SohlaraConsent;if(f&&f.sync)f.sync();}catch(e){}}
+    return value;
+  }
+  function sync(){
+    state=read();
+    if(!state)return;
+    gtag('consent','update',google());
+    forget();
+    activate();
+  }
+
+  w.SohlaraConsent={
+    get:function(){return state?{preferences:state.preferences,statistics:state.statistics,marketing:state.marketing}:null;},
+    allows:allows,set:set,sync:sync,activate:activate
+  };
+  forget();
+  if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',activate);else activate();
+})(window,document);
+</script></head><body>
+  
+
+  
+  <a class="skip" href="#main">Skip to content</a>
+  
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.5 5.8v12.4l10-6.2z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18V6L7.5 9.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18V6L7.5 9.5H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14"/><path d="M5 19c2-4 5-7 9-9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1-4.2A8 8 0 1 1 20 12z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-euro" viewBox="0 0 24 24"><path d="M17.5 6.5A6.5 6.5 0 1 0 17.5 17.5M4.5 10.5h9M4.5 13.5h9"/></symbol>
+  </defs>
+</svg>
+
+<div class="ann" role="region" aria-label="Announcement"><div class="wrap">
+
+  <span><b>1+1 until 1 January:</b> come with someone, the second person stays free.</span>
+  <a href="https://sohlararetreats.com/offer/1plus1/">See the offer →</a>
+
+</div></div>
+
+<header class="nav over" id="nav"><div class="wrap">
+  <a class="brand" href="https://sohlararetreats.com/" aria-label="Sohlara Retreats, home">
+    <img src="https://sohlararetreats.com/static/site/design/concept/img/sohlara-logo.svg" alt="Sohlara" width="132" height="38">
+    <span>Retreats</span>
+  </a>
+  <nav aria-label="Main"><ul>
+    <li><a href="https://sohlararetreats.com/retreats/">Retreats</a></li><li><a href="https://sohlararetreats.com/locations/">Where you stay</a></li><li><a href="https://sohlararetreats.com/team/">Team</a></li><li><a href="https://sohlararetreats.com/resources/">Guides</a></li><li><a href="https://sohlararetreats.com/faq/">FAQ</a></li>
+  </ul></nav>
+  <a class="wa" href="https://wa.me/34690227210" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg>WhatsApp</a>
+  <button class="snd" type="button" id="soundbtn" aria-pressed="false" aria-label="Turn music on" title="Music"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-mute"/></svg></button>
+  <a class="btn btn-white" href="https://sohlararetreats.com/book-your-reset/">Book your stay</a>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></button>
+</div></header>
+<nav class="drawer" id="drawer" aria-label="Menu"><div class="wrap">
+  <a href="https://sohlararetreats.com/retreats/">Retreats <small>3 ways to come</small></a>
+  <a href="https://sohlararetreats.com/locations/">Where you stay <small>Caves · Stone House · Villa</small></a>
+  <a href="https://sohlararetreats.com/team/">Team</a>
+  <a href="https://sohlararetreats.com/resources/">Guides <small>Schedule · excursions · treatments</small></a>
+  <a href="https://sohlararetreats.com/faq/">FAQ</a>
+  <a href="https://sohlararetreats.com/contact/">Contact</a>
+  <a href="https://wa.me/34690227210" target="_blank" rel="noopener">WhatsApp <small>+34 690 227 210</small></a>
+  <a class="btn btn-act" href="https://sohlararetreats.com/book-your-reset/">Book your stay</a>
+</div></nav>
+
+<div id="main" tabindex="-1"><main id="sales"><section class="reset-hero"><div class="reset-wrap reset-section"><p class="reset-eyebrow">For the people who look after everyone, and are running low.</p><h1>Seven mornings to stop running on empty.</h1><p>A holiday helps for a week. Then Monday comes back. The 7-Day Sohlara Reset is the daily practice our founder pieced together after years of searching, and the one we use at our retreat in Tenerife. One short session a day, at home.</p><p class="reset-eyebrow">50% off at launch</p><p class="reset-price">€22 <del>€44</del></p><a class="reset-btn" href="#checkout">Start my 7 days — €22</a><small>One payment · Instant access</small></div></section><div class="reset-wrap"><ul class="reset-lines"><li>7 guided daily sessions</li><li>3 guided audios, morning breathwork and an evening wind-down</li><li>A printable 7-day journal</li><li>Opens on your phone the minute you pay</li></ul></div><section class="reset-sand"><div class="reset-wrap reset-section reset-split"><h2>Does this sound like your week?</h2><div><p>You close your eyes at night and your mind is still in the inbox. You snap at something small, then carry the guilt all evening. Sunday afternoon already feels like Monday. You take a weekend off and need another one to get over it. Someone asks how you are. You say “fine, just busy.”</p><p>Nothing about this makes you weak. It’s what a life with no daily space of your own feels like after a while.</p></div></div></section><section class=""><div class="reset-wrap reset-section reset-split"><h2>Why rest hasn’t been sticking</h2><div><p>A holiday is an event. You go, you rest, you come home, and within days the old pace is back. At our retreats we teach something smaller: a few minutes each morning to breathe, move and notice how you actually are. Small enough to do on a Tuesday. Repeated, it becomes yours.</p></div></div></section><section id="days" class="reset-wrap reset-section reset-split"><div><h2>Your seven days</h2><img class="reset-photo" src="https://sohlararetreats.com/static/site/design/concept/img/duo-yoga-2.jpg" alt="Seated yoga practice at Sohlara"></div><div><ol class="reset-days"><li><span>Day 1</span><div><strong>Check in with yourself</strong>How you really feel, and where your energy goes</div></li><li><span>Day 2</span><div><strong>Know your stress patterns</strong>Map the moments that wind you up</div></li><li><span>Day 3</span><div><strong>Pause and breathe</strong>A guided breathing audio you can use anywhere</div></li><li><span>Day 4</span><div><strong>Move gently</strong>15-minute restorative yoga and mobility</div></li><li><span>Day 5</span><div><strong>Quiet the noise</strong>Guided meditation and journal prompts</div></li><li><span>Day 6</span><div><strong>Find your rhythm</strong>Sleep, food and evenings: choose one small change</div></li><li><span>Day 7</span><div><strong>Build your reset plan</strong>Turn what worked into a plan you’ll keep</div></li></ol><p>Each day takes about [DAILY-MINUTES] minutes. Miss one and pick up the next.</p></div></section><section class="reset-dark"><div class="reset-wrap reset-section reset-split"><h2>Why I built this</h2><div><blockquote>I built more than twenty companies. I had completely forgotten how to take care of the person building them.</blockquote><p>When I was heading for burnout, I tried everything: doctors, therapists, supplements, courses, and trips to India, Peru and Tibet. I spent hundreds of thousands of euros. Some of it helped, for a while. Then it faded.</p><p>What finally worked was simple: a few small practices for breath, body and mind, done every day.</p><p>Healing is not an event. It’s a practice.</p><p>These seven days are where that practice starts. I built it so you don’t have to start from zero.</p><strong>Matheo Sohl</strong><p>Founder of Sohlara, writing from Tenerife</p><p class="reset-pending">Photo of Matheo in Tenerife pending.</p></div></div></section><section class=""><div class="reset-wrap reset-section reset-split"><h2>Who guides your seven days</h2><div><p>The same small team that looks after guests at our 7-Day Reset Retreat in Tenerife.</p><h3>Matheo · Trainer &amp; coach</h3><p>Founder of Sohlara, 15+ years of meditation practice. Leads the meditations and your Day 7 plan.</p><h3>Dr. Amandah Sohl · On-site doctor</h3><p>20+ years in medicine, trained in traditional Eastern practices. Leads Day 6: sleep, food and daily rhythm.</p><h3>Daniela · Yoga &amp; breathwork</h3><p>200-hour certified yoga teacher. Seven years in corporate jobs in the UK before she taught. Leads breathing and movement.</p><p class="reset-pending">Guide assignments and portraits pending confirmation.</p></div></div></section><section class="reset-sand"><div class="reset-wrap reset-section reset-split"><h2>Try a minute first</h2><div><strong>Morning breathing · 60-second sample from Day 3</strong><p class="reset-pending">Audio file pending.</p><strong>Journal preview · The Day 1 page</strong><p class="reset-pending">Journal page pending.</p></div></div></section><div id="included"><section class=""><div class="reset-wrap reset-section reset-split"><h2>Everything you get</h2><div><ul class="reset-lines"><li>7 guided daily sessions</li><li>3 guided audio meditations</li><li>A 10-minute morning breathing practice</li><li>An evening relaxation audio for the hour before bed</li><li>A 15-minute gentle movement video</li><li>A printable 7-day journal</li><li>Your personal reset plan for after day 7</li><li>Phone, tablet or computer, yours to keep [ACCESS-TERMS]</li></ul><p class="reset-eyebrow">50% off at launch</p><p class="reset-price">€22 <del>€44</del></p><p>One payment. Half the regular €44, for launch only.</p><p>What took our founder years and hundreds of thousands of euros to piece together starts here, for the price of a lunch.</p><a class="reset-btn" href="#checkout">Start my 7 days — €22</a></div></div></section></div><section class="reset-sand"><div class="reset-wrap reset-section reset-split"><h2>What people say</h2><div><p class="reset-pending">Reserved for a captioned guest video (45–60 seconds) and three verified guest quotes with names, photos and permission. Hide until supplied.</p></div></div></section><section class=""><div class="reset-wrap reset-section reset-split"><h2>Our promise</h2><div><p>Do the first few days. If the Reset isn’t for you, email us within [REFUND-TERMS] and we’ll refund your €22. No form, no reason needed.</p></div></div></section><section class="reset-sand"><div class="reset-wrap reset-section reset-split"><h2>Questions</h2><div><details><summary>How long does each day take?</summary><p>About [DAILY-MINUTES] minutes. Morning or evening, your choice.</p></details><details><summary>What if I miss a day?</summary><p>Pick up where you left off. The programme waits for you.</p></details><details><summary>Do I need an app or equipment?</summary><p>No. It opens in your browser. A mat or towel for Day 4 is enough.</p></details><details><summary>Is this therapy?</summary><p>No. It’s a wellbeing programme of breathing, gentle movement, rest and reflection, not medical or psychological treatment. If you’ve felt low, anxious or exhausted for a long time, please talk to your doctor or a mental-health professional.</p></details><details><summary>How do I get a refund?</summary><p>Email [SUPPORT-EMAIL] within [REFUND-TERMS]. No questions asked.</p></details></div></div></section><section class="reset-dark"><div class="reset-wrap reset-section reset-split"><h2>Seven mornings, starting tomorrow.</h2><div><p>50% off at launch: €22 instead of €44. One short practice each day, from a retreat in Tenerife to your kitchen table.</p><a class="reset-btn" href="#checkout">Start my 7 days — €22</a><p>And when you’re ready for more, our 7-Day Reset Retreat in Tenerife will be there.</p></div></div></section><div class="reset-programme-legal"><div class="reset-wrap"><span>[COMPANY NAME, ADDRESS, VAT NUMBER]</span><a href="https://sohlararetreats.com/privacy-policy/">Privacy</a><a href="https://sohlararetreats.com/terms-conditions/">Terms</a><small>The 7-Day Sohlara Reset supports everyday wellbeing and is not a substitute for medical or psychological care.</small></div></div><aside class="reset-sticky">€22 · 50% off at launch <a class="reset-btn" href="#checkout">Start my 7 days — €22</a></aside></main><main id="checkout" hidden><div class="reset-wrap reset-section reset-split"><div><p class="reset-eyebrow">Sohlara Retreats</p><h1>You’re one step from Day 1.</h1><p class="reset-eyebrow">50% off at launch</p><p class="reset-price">€22 <del>€44</del></p><h3>The 7-Day Sohlara Reset</h3><p>Instant access · incl. VAT [VAT]</p></div><form class="reset-panel" id="order"><p class="reset-preview">Approval preview · Sample order only</p><label>Email<input type="email" placeholder="guest@example.com" disabled></label><label>First name<input placeholder="Guest" disabled></label><p>Apple Pay · Google Pay · Card</p><p class="reset-pending">Payment methods shown for review.</p><label class="reset-check"><input id="evening" type="checkbox"><span><strong>Yes, add the Evening Wind-Down Pack for €9</strong><br>Three extra guided audios for the hour before bed, plus a printable evening ritual card for your bedside table. For the nights your head is still running at 11pm. One payment, added to your order now.</span></label><p>Order total <output id="total" aria-live="polite">€22</output></p><button>Start my 7 days</button><small>Instant access by email · [REFUND-TERMS] money-back promise · Secure payment</small><label class="reset-check"><input type="checkbox"><span>Send me occasional emails about Sohlara retreats and new programmes. Unsubscribe any time.</span></label></form></div></main><main id="thanks" hidden><div class="reset-wrap reset-section"><p class="reset-eyebrow">Sample confirmation · <span id="receipt"></span></p><h1>You’re in. Day 1 is waiting.</h1><p>Your login details are on their way to your inbox. You can also start right now.</p><details><summary>Open Day 1</summary><p>Preview only · Programme access and delivery email pending.</p></details><p>Tip: pick a time for tomorrow morning and put it in your calendar now. It takes ten seconds.</p><p class="reset-pending">Welcome video from Matheo in Tenerife · 60–90 seconds · pending.</p></div><section class="reset-sand"><div class="reset-wrap reset-section reset-split"><h2>Seven days at home is the start. Seven days in Tenerife is the deep version.</h2><div><p>The 7-Day Reset Retreat is the same practice you’re starting today, with everything else taken care of: 7 days and 6 nights in the Sohlara Caves or the Stone House, two meals a day, the morning programme, and the Sohlara app to keep going at home.</p><img class="reset-photo" src="https://sohlararetreats.com/static/site/design/concept/img/cave-accomodation-11.jpg" alt="Sleeping alcove at Sohlara Caves"><ul class="reset-lines"><li>Yin yoga, breathwork and meditation every morning</li><li>Brunch and dinner every day, vegetarian or vegan</li><li>A free group excursion on Thursdays</li><li>Sauna, cold plunge and jacuzzi</li></ul><p>Your team in Tenerife: Matheo, trainer &amp; coach · Dr. Amandah, on-site doctor · Daniela, yoga &amp; breathwork.</p><strong>From €897 per person · Open all year · Arrive on any day</strong></div></div></section><section class="reset-dark"><div class="reset-wrap reset-section reset-split"><h2>1+1: bring someone, they stay free</h2><div><p class="reset-price">€897 for two <del>€1,794</del></p><p>Book the 7-Day Reset Retreat by 1 January 2027 and the second person stays free, in a shared cave room.</p><p>Want privacy? The Stone House has only three private rooms. Until 1 January a double costs the single price: €1,394 for two instead of €1,947.</p><p>For arrivals until 31 March 2027, except 20 December to 5 January.</p><p>Seven days in Tenerife, and the person you bring stays free. Not sure yet? Ask us anything on WhatsApp first, with no pressure to book.</p><a class="reset-btn" href="https://sohlararetreats.com/book-your-reset/?room=cave-4&amp;units=2">Book with 1+1</a><p>20% holds your place. Pay the rest when you arrive. Arrive from 6 January at the normal price; festive nights cost 50% more.</p><a href="https://wa.me/34690227210">Questions? Ask us on WhatsApp</a></div></div></section></main></div><script>function previewConsentReceipt(){return Promise.resolve({ok:true})}</script>
+
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <a class="logo" href="https://sohlararetreats.com/" aria-label="Sohlara Retreats, home"><img src="https://sohlararetreats.com/static/site/design/concept/img/sohlara-logo.svg" alt="Sohlara" width="146" height="42"></a>
+      <p class="tag">Retreats in Tenerife for people who find it hard to switch off. Part of Sohlara.</p>
+    </div>
+    <div><h2>Retreats</h2><ul>
+      <li><a href="https://sohlararetreats.com/retreats/7-day-reset/">7-Day Reset Retreat</a></li><li><a href="https://sohlararetreats.com/retreats/tenerife-new-year/">New Year’s Eve</a></li><li><a href="https://sohlararetreats.com/retreats/feminine-reset/">Feminine Reset</a></li><li><a href="https://sohlararetreats.com/retreats/">All retreats</a></li></ul></div>
+    <div><h2>Plan your stay</h2><ul>
+      <li><a href="https://sohlararetreats.com/sohlara-caves/">Caves</a></li><li><a href="https://sohlararetreats.com/sohlara-stone-house/">Stone House</a></li><li><a href="https://sohlararetreats.com/sohlara-villa/">Villa</a></li><li><a href="https://sohlararetreats.com/resources/weekly-retreat-schedule/">Weekly schedule</a></li><li><a href="https://sohlararetreats.com/faq/">FAQ</a></li><li><a href="https://sohlararetreats.com/contact/">Contact</a></li><li><a href="https://sohlararetreats.com/account/login/">Log in</a></li></ul></div>
+    <div><h2>Contact</h2><ul>
+      <li><a href="mailto:contact@sohlararetreats.com">contact@sohlararetreats.com</a></li><li><a href="tel:+34690227210">+34 690 227 210</a></li><li><a href="https://wa.me/34690227210" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://www.sohlara.com/" target="_blank" rel="noopener">The Sohlara app</a></li></ul></div>
+  </div>
+  <p class="notice"><b>A retreat does not replace medical or psychological care.</b> If you need urgent help while you are in Spain, call <span class="n">112</span>.</p>
+  <div class="legal">
+    <span>© 2026 Sohlara Retreats · Tenerife, Canary Islands, Spain</span>
+    <nav aria-label="Legal"><a href="https://sohlararetreats.com/terms-conditions/">Terms &amp; Conditions</a><a href="https://sohlararetreats.com/privacy-policy/">Privacy Policy</a><a href="https://sohlararetreats.com/cookie-policy/">Cookies Policy</a><button type="button" class="cookie-settings" data-cc-open>Cookie settings</button></nav>
+  </div>
+</div></footer>
+
+  
+<style>
+  .cbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;align-items:center;gap:16px;
+    padding:9px 16px calc(9px + env(safe-area-inset-bottom));background:#0c2f2b;color:#fff;
+    border-top:1px solid rgba(233,184,79,.22);box-shadow:0 -8px 28px rgba(0,0,0,.22);font-family:Montserrat,system-ui,sans-serif}
+  .cbar-price{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none;min-height:46px;margin:0;
+    padding:0 18px 0 6px;border-right:1px solid rgba(255,255,255,.24);line-height:1;white-space:nowrap;text-align:center}
+  .cbar-price b{font-size:25px;font-weight:700;letter-spacing:-.01em}
+  .cbar-book{display:flex;flex:1;align-items:center;justify-content:center;min-height:50px;padding:0 20px;border-radius:999px;
+    background:linear-gradient(180deg,#d7e64f,#bfd332);color:#0c2f2b;font-size:17px;font-weight:800;line-height:1;
+    letter-spacing:.08em;text-transform:uppercase;text-decoration:none;white-space:nowrap;box-shadow:0 6px 18px rgba(191,211,50,.22);
+    transition:transform .15s ease,filter .15s ease}
+  .cbar-lead{margin-right:.55em;letter-spacing:.02em}
+  .cbar-book:hover{filter:brightness(1.05)}
+  .cbar-book:active{transform:translateY(1px)}
+  .cbar-book:focus-visible{outline:3px solid #fab53c;outline-offset:2px}
+  body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+  #cc-reopen{bottom:calc(84px + env(safe-area-inset-bottom))!important}
+  .bts-page .bts-sticky{bottom:calc(69px + env(safe-area-inset-bottom))!important}
+  @media (max-width:340px){.cbar{gap:12px;padding-left:12px;padding-right:12px}.cbar-price{padding-right:12px}.cbar-book{font-size:15px;padding:0 14px}}
+  @media (min-width:900px){
+    .cbar{left:auto;right:20px;bottom:20px;gap:18px;padding:8px;border:1px solid rgba(233,184,79,.22);border-radius:999px;
+      box-shadow:0 12px 32px rgba(12,47,43,.32)}
+    .cbar-price{min-height:42px;padding:0 18px 0 14px}
+    .cbar-price b{font-size:22px}
+    .cbar-book{flex:none;min-width:190px;min-height:48px;font-size:15px}
+    body{padding-bottom:0}
+    #cc-reopen{bottom:calc(16px + env(safe-area-inset-bottom))!important}
+  }
+  @media print{.cbar{display:none}body{padding-bottom:0}}
+</style>
+<nav class="cbar" aria-label="Book">
+  
+  <a class="cbar-book" href="https://wa.me/34690227210" target="_blank" rel="noopener" aria-label="1+1 Book now on WhatsApp"><span class="cbar-lead">1+1</span>Book now</a>
+</nav>
+
+  
+  
+
+<style>
+  .ofp{position:fixed;inset:0;z-index:2147482995;display:flex;align-items:center;justify-content:center;padding:16px;
+    background:rgba(0,0,0,.62);opacity:0;transition:opacity .25s ease;font-family:Montserrat,system-ui,sans-serif}
+  .ofp[hidden]{display:none}
+  .ofp.is-open{opacity:1}
+  .ofp *{box-sizing:border-box}
+  .ofp-box{position:relative;width:100%;max-width:420px;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);
+    overflow:auto;background:#000;color:#fff;border:1px solid rgba(208,169,106,.38);border-radius:20px;
+    box-shadow:0 24px 64px rgba(0,0,0,.5);transform:translateY(12px);transition:transform .25s ease;text-align:center}
+  .ofp.is-open .ofp-box{transform:none}
+  .ofp-band{margin:0;padding:14px 56px 15px;background:#0c2f2b;color:#fff;font-family:Georgia,"Times New Roman",serif;
+    font-size:21px;font-weight:400;line-height:1.2;letter-spacing:0}
+  .ofp-hero{position:relative;background:#111}
+  .ofp-img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 40%}
+  .ofp-badge{position:absolute;left:16px;top:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    width:104px;height:104px;margin:0;border-radius:50%;background:#b9cf32;color:#0b0b0b;transform:rotate(-8deg);
+    box-shadow:0 10px 28px rgba(0,0,0,.35)}
+  .ofp-badge b{display:block;font-size:36px;font-weight:900;line-height:.95;letter-spacing:-.03em}
+  .ofp-badge span{display:block;margin-top:3px;padding:0 12px;font-size:10px;font-weight:800;line-height:1.15;text-transform:uppercase}
+  .ofp-body{padding:20px 22px 18px}
+  .ofp-label{margin:0 0 8px;color:#d0a96a;font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1.4;text-transform:uppercase}
+  .ofp h2{margin:0;font-family:inherit;font-size:25px;line-height:1.15;font-weight:800;letter-spacing:-.01em;color:#fff}
+  .ofp-price{display:flex;align-items:baseline;justify-content:center;gap:12px;margin:14px 0 0}
+  .ofp-price b{font-family:Georgia,"Times New Roman",serif;font-size:46px;font-weight:400;line-height:1;color:#b9cf32}
+  .ofp-price s{font-size:19px;color:rgba(255,255,255,.85);text-decoration-thickness:2px}
+  .ofp-note{margin:6px 0 0;color:rgba(255,255,255,.72);font-size:13px;line-height:1.45}
+  .ofp-cta{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:16px;padding:0 22px;border-radius:999px;
+    background:#b9cf32;color:#0b0b0b!important;font-size:15px;font-weight:800;letter-spacing:.02em;text-transform:uppercase;
+    text-decoration:none!important;box-shadow:0 10px 24px rgba(185,207,50,.22);transition:background .15s ease}
+  .ofp-cta:hover{background:#a6bb26}
+  .ofp-later{display:block;margin:6px auto 0;padding:8px 12px;background:none;border:0;color:rgba(255,255,255,.78);font:inherit;font-size:14px;
+    text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+  .ofp-small{margin:8px 0 0;color:rgba(255,255,255,.55);font-size:12px;line-height:1.5}
+  .ofp-x{position:absolute;top:8px;right:8px;z-index:1;display:flex;align-items:center;justify-content:center;width:40px;height:40px;
+    padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.94);color:#0c2f2b;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+  .ofp-x svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+  .ofp :focus-visible{outline:3px solid #b9cf32;outline-offset:2px}
+  @media (max-width:380px){.ofp-body{padding:16px 16px 14px}.ofp h2{font-size:22px}.ofp-price b{font-size:40px}
+    .ofp-badge{width:90px;height:90px}.ofp-badge b{font-size:31px}.ofp-band{font-size:19px}}
+  @media (max-height:640px){.ofp-img{aspect-ratio:2/1}.ofp-small{display:none}}
+  @media (prefers-reduced-motion:reduce){.ofp,.ofp-box{transition:none}}
+  @media print{.ofp{display:none!important}}
+</style>
+<div class="ofp" id="offer-popup" hidden data-offer-key="1plus1-2026-12">
+  <div class="ofp-box" role="dialog" aria-modal="true" aria-labelledby="ofp-title" aria-describedby="ofp-text">
+    <button type="button" class="ofp-x" data-ofp-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+
+    <p class="ofp-band">The 7-Day Reset, for two</p>
+    <div class="ofp-hero">
+      <img class="ofp-img" data-src="https://sohlararetreats.com/static/site/design/img/offer/popup-bonfire.jpg" alt="" width="880" height="550">
+      <p class="ofp-badge" aria-hidden="true"><b>1+1</b><span>Second person free</span></p>
+    </div>
+    <div class="ofp-body">
+      <p class="ofp-label">1+1 · until 1 January</p>
+      <h2 id="ofp-title">Come with someone. They stay free.</h2>
+      <p class="ofp-price"><b>€897</b> <s aria-label="instead of €1,794">€1,794</s></p>
+      <p class="ofp-note" id="ofp-text">for two in a shared cave room · 7 days, meals included</p>
+      <a class="ofp-cta" href="https://sohlararetreats.com/offer/1plus1/" data-ofp-go>See the 1+1 offer</a>
+      <button type="button" class="ofp-later" data-ofp-close>No thanks</button>
+      <p class="ofp-small">Book by 1 January 2027 for an arrival until 31 March 2027, except 20 December to 5 January.</p>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var popup = document.getElementById('offer-popup');
+  if (!popup) return;
+  var box = popup.querySelector('.ofp-box');
+  var DELAY = 8000;               // 8 seconds on the site (was 15 until 3 Dec 2026, 16:41)
+  var AGAIN = 7 * 24 * 3600e3;    // then not again for 7 days in this browser
+  var SEEN = 'sohlara-offer-popup';
+  var VISIT = 'sohlara-visit-start';
+  var offerKey = popup.getAttribute('data-offer-key');
+  var get = function (store, key) { try { return window[store].getItem(key); } catch (e) { return null; } };
+  var put = function (store, key, value) { try { window[store].setItem(key, value); } catch (e) { /* private mode */ } };
+  var track = function (action) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'offer_popup', offer_popup_action: action, offer_key: offerKey });
+  };
+
+  try {
+    var seen = JSON.parse(get('localStorage', SEEN) || 'null');
+    if (seen && seen.key === offerKey && Date.now() - seen.at < AGAIN) return;
+  } catch (e) { /* ignore a broken value */ }
+
+  // Time on the site: from the first page of this visit (sessionStorage), else from this page.
+  var start = Number(get('sessionStorage', VISIT)) || 0;
+  if (!start || start > Date.now()) { start = Date.now(); put('sessionStorage', VISIT, String(start)); }
+
+  var visible = function (id) {
+    var el = document.getElementById(id);
+    return Boolean(el && getComputedStyle(el).display !== 'none' && el.getClientRects().length);
+  };
+  // Not over the cookie banner or its settings, not in a background tab: try again a little later.
+  var busy = function () { return document.hidden || visible('cc-banner') || visible('cc-prefs'); };
+
+  var lastFocus = null;
+  var focusables = function () {
+    return Array.prototype.filter.call(box.querySelectorAll('a[href], button'), function (el) { return el.offsetParent !== null; });
+  };
+  var onKey = function (e) {
+    if (e.key === 'Escape') { e.preventDefault(); close('escape'); return; }
+    if (e.key !== 'Tab') return;
+    var items = focusables();
+    if (!items.length) return;
+    var first = items[0], last = items[items.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  };
+
+  function open() {
+    if (busy()) { setTimeout(open, 1500); return; }
+    var img = popup.querySelector('img[data-src]');
+    if (img) { img.src = img.getAttribute('data-src'); img.removeAttribute('data-src'); }
+    put('localStorage', SEEN, JSON.stringify({ key: offerKey, at: Date.now() }));
+    lastFocus = document.activeElement;
+    popup.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+    void popup.offsetWidth;  // apply display first, so the fade-in runs (no requestAnimationFrame: it can be held back)
+    popup.classList.add('is-open');
+    document.addEventListener('keydown', onKey);
+    var cta = popup.querySelector('[data-ofp-go]');
+    if (cta) cta.focus({ preventScroll: true });
+    track('view');
+  }
+
+  function close(how) {
+    popup.classList.remove('is-open');
+    document.removeEventListener('keydown', onKey);
+    document.documentElement.style.overflow = '';
+    setTimeout(function () { popup.hidden = true; }, 250);
+    if (lastFocus && lastFocus.focus && how !== 'go') lastFocus.focus({ preventScroll: true });
+    track(how || 'close');
+  }
+
+  popup.addEventListener('click', function (e) {
+    if (e.target === popup) { close('backdrop'); return; }
+    if (e.target.closest('[data-ofp-close]')) { close('close'); return; }
+    if (e.target.closest('[data-ofp-go]')) close('go');
+  });
+
+  setTimeout(open, Math.max(0, start + DELAY - Date.now()));
+})();
+</script>
+
+
+  
+  <style>.grecaptcha-badge { visibility: hidden; }</style><p data-sohlara-recaptcha-note style="margin:0;padding:8px;text-align:center;font-size:12px;color:#47534d;background:#f5f5ef">This site is protected by reCAPTCHA.</p>
+
+<style>
+  /* Dark teal card in the style of the public site (humangarage.net look, Sohlara colours).
+     Above everything, incl. the WhatsApp bubble and Google's reCAPTCHA badge (website-copy-v3, GDPR). */
+  #cc-banner,#cc-prefs{position:fixed;z-index:2147483000;font-family:inherit;display:none;box-sizing:border-box}
+  #cc-prefs{z-index:2147483002}
+  #cc-banner *,#cc-prefs *{box-sizing:border-box}
+  #cc-overlay{position:fixed;inset:0;background:rgba(4,24,21,.6);z-index:2147483001;display:none}
+  #cc-banner{left:20px;right:20px;bottom:20px;max-width:560px;background:#133430;color:#fff;
+    border:1px solid rgba(255,255,255,.1);border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.35);padding:24px}
+  #cc-banner h3{margin:0 0 8px;font-size:1.05rem;font-weight:600;color:#fff}
+  #cc-banner p{margin:0 0 16px;font-size:.85rem;line-height:1.6;color:rgba(255,255,255,.7)}
+  #cc-banner a{color:#e9b74f;text-decoration:underline;text-underline-offset:3px}
+  .cc-actions{display:flex;gap:10px;flex-wrap:wrap}
+  /* Accept all, Reject all and Preferences share one style: no option is pushed over another. */
+  .cc-btn{cursor:pointer;min-height:44px;border:2px solid #e9b74f;background:transparent;color:#e9b74f;
+    padding:8px 18px;border-radius:6px;font:inherit;font-size:.85rem;font-weight:600;line-height:1.2;transition:.2s}
+  /* Hover only where there is one, so a tapped button doesn't stay filled on phones. */
+  @media (hover:hover){.cc-btn:hover{background:#e9b74f;color:#0c2f2b}.cc-btn.primary:hover{background:#f3cb77;border-color:#f3cb77}.cc-close:hover{background:rgba(255,255,255,.16)}}
+  .cc-btn:focus-visible,.cc-close:focus-visible,.cc-switch input:focus-visible+.cc-slider{outline:2px solid #e9b74f;outline-offset:2px}
+  .cc-btn.primary{background:#e9b74f;color:#0c2f2b}
+  #cc-prefs{left:50%;top:50%;transform:translate(-50%,-50%);width:min(520px,92vw);color:#fff;
+    background:#133430;border:1px solid rgba(255,255,255,.1);border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.4);padding:28px;max-height:88vh;overflow:auto}
+  #cc-prefs h3{margin:0 0 16px;padding-right:40px;font-size:1.2rem;font-weight:600;color:#fff}
+  .cc-close{position:absolute;top:16px;right:16px;width:36px;height:36px;border:0;border-radius:50%;cursor:pointer;
+    background:rgba(255,255,255,.08);color:#fff;font-size:22px;line-height:1}
+  /* Phones: a bottom sheet across the width; Accept/Reject side by side, Preferences below. */
+  @media (max-width:520px){
+    #cc-banner{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:20px}
+    #cc-banner .cc-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    #cc-banner .cc-btn{padding:8px 10px}
+    #cc-banner .cc-btn[data-cc="prefs"]{grid-column:1 / -1}
+    #cc-prefs{padding:22px 20px}
+    #cc-prefs .cc-actions{display:grid;grid-template-columns:1fr;gap:8px}
+  }
+  .cc-cat{display:flex;justify-content:space-between;align-items:center;gap:14px;
+    padding:14px 0;border-top:1px solid rgba(255,255,255,.1)}
+  /* Own colour: on raw landing pages the page's h4 rule would otherwise win (dark on dark). */
+  .cc-cat h4{margin:0 0 4px;font-size:.95rem;font-weight:600;color:#fff}
+  .cc-cat p{margin:0;font-size:.8rem;color:rgba(255,255,255,.6)}
+  .cc-switch{position:relative;width:44px;height:24px;flex:0 0 auto}
+  .cc-switch input{opacity:0;width:0;height:0}
+  .cc-slider{position:absolute;inset:0;background:rgba(255,255,255,.2);border-radius:24px;transition:.3s;cursor:pointer}
+  .cc-slider::before{content:"";position:absolute;height:18px;width:18px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.3s}
+  .cc-switch input:checked+.cc-slider{background:#e9b74f}
+  .cc-switch input:checked+.cc-slider::before{transform:translateX(20px)}
+  .cc-switch input:disabled+.cc-slider{background:#d3a237;opacity:1;cursor:not-allowed}
+  .cc-switch input:disabled+.cc-slider::before{opacity:.85}
+  #cc-prefs .cc-actions{margin-top:22px}
+  /* "Cookie settings" for pages without a footer (raw landing pages, standalone forms): see the script. */
+  #cc-reopen{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:2147482990;display:none;
+    align-items:center;justify-content:center;width:40px;height:40px;padding:0;border-radius:50%;cursor:pointer;
+    border:1px solid rgba(233,183,79,.6);background:#133430;color:#e9b74f;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+  #cc-reopen svg{width:22px;height:22px}
+</style>
+
+<div id="cc-overlay"></div>
+
+<div id="cc-banner" role="region" aria-labelledby="cc-banner-title">
+  <h3 id="cc-banner-title">We value your privacy</h3>
+  <p>We use cookies to improve your experience, analyse traffic and for marketing. Optional cookies stay off until you accept them, and you can change your choice any time under “Cookie settings” or on our <a href="https://sohlararetreats.com/cookie-policy/">Cookies Policy</a> page.</p>
+  <div class="cc-actions">
+    <button type="button" class="cc-btn" data-cc="accept_all">Accept all</button>
+    <button type="button" class="cc-btn" data-cc="reject_all">Reject all</button>
+    <button type="button" class="cc-btn" data-cc="prefs">Preferences</button>
+  </div>
+</div>
+
+<div id="cc-prefs" role="dialog" aria-modal="true" aria-labelledby="cc-prefs-title">
+  <button type="button" class="cc-close" data-cc="close" aria-label="Close">&times;</button>
+  <h3 id="cc-prefs-title">Cookie preferences</h3>
+  <div class="cc-cat">
+    <div><h4>Necessary</h4><p>Required for the site to work: security and spam protection (Google reCAPTCHA), payments (Stripe) and remembering this choice. Always on.</p></div>
+    <label class="cc-switch"><input type="checkbox" checked disabled aria-label="Necessary (always on)"><span class="cc-slider"></span></label>
+  </div>
+  <div class="cc-cat">
+    <div><h4>Preferences</h4><p>Remember your choices like language and region.</p></div>
+    <label class="cc-switch"><input type="checkbox" id="cc-preferences" aria-label="Preferences"><span class="cc-slider"></span></label>
+  </div>
+  <div class="cc-cat">
+    <div><h4>Statistics</h4><p>Help us understand how visitors use the site (Google Analytics and our own visit statistics).</p></div>
+    <label class="cc-switch"><input type="checkbox" id="cc-statistics" aria-label="Statistics"><span class="cc-slider"></span></label>
+  </div>
+  <div class="cc-cat">
+    <div><h4>Marketing</h4><p>Used to deliver relevant ads and measure campaigns (Meta Pixel, Google Tag Manager).</p></div>
+    <label class="cc-switch"><input type="checkbox" id="cc-marketing" aria-label="Marketing"><span class="cc-slider"></span></label>
+  </div>
+  <div class="cc-actions">
+    <button type="button" class="cc-btn primary" data-cc="save">Save preferences</button>
+    <button type="button" class="cc-btn" data-cc="accept_all">Accept all</button>
+    <button type="button" class="cc-btn" data-cc="reject_all">Reject all</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // UI only: the stored choice, Consent Mode and tag activation are in _consent_core.html.
+  var C=window.SohlaraConsent, CONSENT_URL="/t/consent/", CATS=['preferences','statistics','marketing'];
+  if(!C)return;
+  // Landing pages saved from a browser carry old copies of this banner (and of its script) in their content. This copy
+  // is injected last, so the earlier ones go, along with the click handlers their scripts bound; an earlier copy of this
+  // very script stands down too (live() is false for it), so one click is one choice and one logged consent.
+  var me={};window.__ccBanner=me;
+  function live(){return window.__ccBanner===me;}
+  ['cc-overlay','cc-banner','cc-prefs'].forEach(function(id){
+    var all=document.querySelectorAll('[id="'+id+'"]');
+    for(var i=0;i<all.length-1;i++)all[i].remove();
+  });
+  document.querySelectorAll('[id="cc-reopen"]').forEach(function(el){el.remove();});  // an earlier copy's; this one makes its own
+  var banner=document.getElementById('cc-banner'),
+      prefs=document.getElementById('cc-prefs'),
+      overlay=document.getElementById('cc-overlay'),
+      framed=window.top!==window,
+      returnFocus=null,
+      reopen=null;
+
+  // Inside an iframe (embed-mode forms) the parent page asks.
+  if(!C.get()&&!framed){banner.style.display='block';}
+
+  // Pages without a footer "Cookie settings" (raw landing pages, standalone forms) get a small floating button once a
+  // choice is stored, so it can be changed or withdrawn as easily as it was given. It sits above any bar fixed to the
+  // bottom-left corner (the sticky "Book" bars of some landing pages on phones).
+  if(!framed&&!document.querySelector('[data-cc-open]')){
+    reopen=document.createElement('button');
+    reopen.type='button';reopen.id='cc-reopen';reopen.title='Cookie settings';
+    reopen.setAttribute('data-cc-open','');reopen.setAttribute('aria-label','Cookie settings');
+    reopen.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 3 3 0 0 1-3.5-3.5A3 3 0 0 1 14 5.5 3 3 0 0 1 12 3z"/><circle cx="8.5" cy="10.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="16" cy="13.5" r=".6" fill="currentColor"/></svg>';
+    document.body.appendChild(reopen);
+  }
+  function placeReopen(){
+    if(!live())return;
+    if(!reopen||!C.get()){if(reopen)reopen.style.display='none';return;}
+    var lift=0,h=window.innerHeight;
+    document.querySelectorAll('body *').forEach(function(el){
+      if(el===reopen||el.closest('#cc-banner,#cc-prefs,#cc-overlay'))return;
+      var cs=getComputedStyle(el);
+      if(cs.position!=='fixed'||cs.display==='none'||cs.visibility==='hidden')return;
+      var r=el.getBoundingClientRect();
+      if(!r.width||!r.height||r.height>h/2||r.left>60||r.bottom<h-2||r.top>=h)return;
+      lift=Math.max(lift,h-r.top);
+    });
+    reopen.style.bottom='calc('+(lift+16)+'px + env(safe-area-inset-bottom))';
+    reopen.style.display='flex';
+  }
+  if(reopen){
+    var placeTimer=null;
+    var placeSoon=function(){clearTimeout(placeTimer);placeTimer=setTimeout(placeReopen,200);};
+    placeReopen();
+    window.addEventListener('load',placeSoon);
+    window.addEventListener('resize',placeSoon);
+    setTimeout(placeReopen,2000);
+  }
+
+  function choose(action,choice){
+    C.set(choice);
+    // Log the decision (with IP) for the admin backend; the cookie is already written.
+    // url + referrer: the page was rendered before consent, so the server starts the visit from them.
+    var body={url:location.href,referrer:document.referrer,action:action};
+    CATS.forEach(function(c){body[c]=!!choice[c];});
+    try{
+      void 0;
+    }catch(e){}
+    banner.style.display='none';
+    closePrefs();
+    placeReopen();
+  }
+  function openPrefs(){
+    // Reflect the stored choice (nothing pre-ticked before one is made).
+    var s=C.get()||{};
+    CATS.forEach(function(c){document.getElementById('cc-'+c).checked=!!s[c];});
+    returnFocus=document.activeElement;
+    prefs.style.display='block';overlay.style.display='block';
+    document.getElementById('cc-preferences').focus();
+  }
+  function closePrefs(){
+    if(prefs.style.display!=='block')return;
+    prefs.style.display='none';overlay.style.display='none';
+    if(returnFocus&&returnFocus.focus)returnFocus.focus();
+    returnFocus=null;
+  }
+
+  // Delegated, so any [data-cc-open] (e.g. the footer's "Cookie settings") works wherever it is.
+  document.addEventListener('click',function(e){
+    if(!live())return;
+    var el=e.target.closest&&e.target.closest('[data-cc],[data-cc-open]');
+    if(!el)return;
+    if(el.hasAttribute('data-cc-open')){e.preventDefault();openPrefs();return;}
+    var a=el.getAttribute('data-cc');
+    if(a==='accept_all') choose(a,{preferences:true,statistics:true,marketing:true});
+    else if(a==='reject_all') choose(a,{});
+    else if(a==='prefs') openPrefs();
+    else if(a==='close') closePrefs();
+    else if(a==='save'){
+      var choice={};
+      CATS.forEach(function(c){choice[c]=document.getElementById('cc-'+c).checked;});
+      choose('custom',choice);
+    }
+  });
+  overlay.addEventListener('click',closePrefs);
+  document.addEventListener('keydown',function(e){
+    if(!live()||prefs.style.display!=='block')return;
+    if(e.key==='Escape'){closePrefs();return;}
+    if(e.key!=='Tab')return;
+    // Keep keyboard focus inside the open dialog.
+    var f=prefs.querySelectorAll('button,input:not([disabled])'),first=f[0],last=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+  });
+})();
+</script>
+
+
+  <script src="navigation.js"></script></body></html>
